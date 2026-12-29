@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "batterytwin"
+version = "0.1.0"
+description = "Electrothermal battery model calibration and uncertainty validation"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.6"]
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+[project.scripts]
+batterytwin = "batterytwin.__main__:main"
+[tool.setuptools.packages.find]
+include = ["batterytwin*"]

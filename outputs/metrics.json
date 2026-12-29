@@ -1,0 +1,147 @@
+{
+  "data": "synthetic RK4 reference; independently generated trajectories",
+  "splits": {
+    "train": 30,
+    "validation": 10,
+    "calibration": 80,
+    "id_test": 80,
+    "ood_test": 80
+  },
+  "params": {
+    "Q": 2.979741263841233,
+    "r0": 0.0244756745720632,
+    "r1": 0.013917834852366863,
+    "tau1": 17.13412145820529,
+    "r2": 0.022061065294013756,
+    "tau2": 147.31361182101273,
+    "cap": 78.37412987006472,
+    "rth": 5.02533235330243,
+    "activation": 1753.5418923555928
+  },
+  "fit": {
+    "nfev": 9,
+    "success": true,
+    "cost": 597.164104624465
+  },
+  "one_rc_fit": {
+    "nfev": 11,
+    "success": true,
+    "cost": 787.9213873074107
+  },
+  "ridge_alpha": 0.01,
+  "metrics": {
+    "two_rc": {
+      "id_test": {
+        "rmse_against_latent_truth": [
+          0.0025399390466184497,
+          0.019258148219639178
+        ],
+        "uncertainty": {
+          "trajectory": 0.825,
+          "point": [
+            0.997,
+            0.999875
+          ],
+          "halfwidth": [
+            0.012809289316797923,
+            0.32023223291994807
+          ]
+        }
+      },
+      "ood_test": {
+        "rmse_against_latent_truth": [
+          0.03484060208009562,
+          0.25012026428290873
+        ],
+        "uncertainty": {
+          "trajectory": 0.0,
+          "point": [
+            0.219875,
+            0.771
+          ],
+          "halfwidth": [
+            0.012809289316797923,
+            0.32023223291994807
+          ]
+        }
+      }
+    },
+    "one_rc": {
+      "id_test": {
+        "rmse_against_latent_truth": [
+          0.0038233310951084226,
+          0.02418947001656127
+        ],
+        "uncertainty": {
+          "trajectory": 0.85,
+          "point": [
+            0.997375,
+            1.0
+          ],
+          "halfwidth": [
+            0.01569356261727828,
+            0.39233906543195696
+          ]
+        }
+      },
+      "ood_test": {
+        "rmse_against_latent_truth": [
+          0.03393704949034657,
+          0.2303130229060717
+        ],
+        "uncertainty": {
+          "trajectory": 0.0,
+          "point": [
+            0.25125,
+            0.8915
+          ],
+          "halfwidth": [
+            0.01569356261727828,
+            0.39233906543195696
+          ]
+        }
+      }
+    },
+    "ridge": {
+      "id_test": {
+        "rmse_against_latent_truth": [
+          0.0027397040768466514,
+          0.23232626002006948
+        ],
+        "uncertainty": {
+          "trajectory": 0.9375,
+          "point": [
+            1.0,
+            0.998875
+          ],
+          "halfwidth": [
+            0.03206095472086673,
+            0.8015238680216683
+          ]
+        }
+      },
+      "ood_test": {
+        "rmse_against_latent_truth": [
+          0.07215211842396527,
+          2.5553875121277807
+        ],
+        "uncertainty": {
+          "trajectory": 0.0,
+          "point": [
+            0.210375,
+            0.39475
+          ],
+          "halfwidth": [
+            0.03206095472086673,
+            0.8015238680216683
+          ]
+        }
+      }
+    }
+  },
+  "input_support": {
+    "id_test": 0.0375,
+    "ood_test": 1.0
+  },
+  "reference_disclosure": "Synthetic data, not cell qualification or a battery management system."
+}
